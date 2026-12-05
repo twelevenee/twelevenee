@@ -1,52 +1,28 @@
-# Hi, I'm Jey
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="assets/banner-dark.svg">
+  <img src="assets/banner-light.svg" width="100%" alt="Jey Kim. Human-Centered NLP, Human-AI Interaction, LLM Evaluation. Whose standards do our evaluations encode?">
+</picture>
 
-I study Artificial Intelligence at Sungkyunkwan University and build language systems for more human, accessible, and socially aware technology.
+I'm an undergraduate in Applied AI at Sungkyunkwan University.
+I study how AI systems that appear neutral affect different users differently.
 
-My interests sit between NLP, LLMs, and human-centered questions: how AI changes the way people understand information, make decisions, and relate to one another.
+## Questions I keep asking
 
-## What I'm Exploring
+- **Whose judgment is the standard?** LLM judges and the cultural errors they miss
+- **Who is the simulated user?** What user simulators should reproduce, including their blind spots
+- **Do people notice when a model just agrees?** LLM sycophancy, type by type
 
-- NLP and large language models
-- Information accessibility and public understanding
-- Fairness, ethics, and social impact in AI systems
-- Human-centered AI for care, loneliness, and everyday decisions
-- The relationship between poetry, humanities, and computation
+## Work you can open
 
-## Current Focus
+- **[Structural risk pathways to youth withdrawal](https://github.com/twelevenee/youth-isolation-risk-pathways)**<br>
+  Does structural disadvantage push young people into isolation risk and into severe withdrawal in the same way? Survey-weighted analysis of national microdata (N = 15,098), with the poster and a list of what was corrected after presentation.
+- **[Who Gets Heard?](https://github.com/twelevenee/birdsong-long-tail)**<br>
+  Are under-recorded bird species left behind by audio models? A pre-registered study, including the hypothesis that failed.
+- **[Gender bias in Korean word embeddings](https://github.com/twelevenee/korean-embedding-bias)** · [across corpora](https://github.com/twelevenee/korean-embedding-bias-multidomain)<br>
+  What does debiasing fix, what does it break, and does the bias depend on what the model reads?
+- **[Name It](https://github.com/twelevenee/nameitt)** (discontinued prototype)<br>
+  A tool for naming experiences of gender-based harm, with an honest account of what it gets wrong.
 
-- Learning how modern LLM systems are designed, evaluated, and deployed
-- Building projects that make complex information easier to understand
-- Thinking about how AI can support people without flattening human nuance
+I also write poetry.
 
-## Featured Work
-
-<!-- Replace these with your actual projects when ready. -->
-
-### Accessible Language AI
-
-Tools and experiments focused on making difficult information clearer, more readable, and easier to act on.
-
-### Human-Centered LLM Research
-
-Explorations around trust, fairness, accessibility, and the social effects of intelligent systems.
-
-### Poetry and Computation
-
-Creative experiments with language, interpretation, and the boundary between technical systems and human expression.
-
-## Tech Stack
-
-**AI / ML:** Python, PyTorch, TensorFlow, Keras, scikit-learn  
-**Data:** R, Pandas, NumPy, Matplotlib, SQLite  
-**Web / Product:** TypeScript, JavaScript, React, FastAPI, Supabase, PostgreSQL, Vercel  
-**Tools:** GitHub, GitLab, Figma, Anaconda, Markdown, C
-
-## Beyond Code
-
-I write poems and care about building technology with human sensitivity.
-
-Outside of work, I like quiet walks by the sea or in parks, reading in sunny cafes, tennis, and travel.
-
-## Connect
-
-[LinkedIn](https://www.linkedin.com/in/jey-kim) · [Email](mailto:jeynkimn@gmail.com)
+[Email](mailto:jeynkimn@gmail.com) · [LinkedIn](https://www.linkedin.com/in/jey-kim) · Seoul
