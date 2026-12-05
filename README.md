@@ -5,7 +5,7 @@
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="assets/mission-dark.svg">
-  <img src="assets/mission-light.svg" width="100%" alt="What I do: I study how AI systems that look neutral affect different people differently, especially those at the margins, and whose standards our evaluations encode. Why I do it: Systems built for the average user fail real people. I want those failures measured, starting with the people our evaluations leave out.">
+  <img src="assets/mission-light.svg" width="100%" alt="What I do: I study how AI systems that look neutral treat people differently: the biases they inherit from data and algorithms, who bears them, and whose standards our evaluations encode. Why I do it: Systems built for the average user fail real people. I want those failures measured, starting with the people our evaluations leave out.">
 </picture>
 
 <p align="center">
