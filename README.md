@@ -34,6 +34,4 @@
 <a href="https://github.com/twelevenee/nameitt"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/card-nameitt-dark.svg"><img src="assets/card-nameitt-light.svg" width="49%" alt="Name It, a discontinued prototype"></picture></a>
 </p>
 
-<sub>The embedding study continues across corpora in <a href="https://github.com/twelevenee/korean-embedding-bias-multidomain">korean-embedding-bias-multidomain</a>.</sub>
-
 <p align="center"><sub>I also write poetry.</sub></p>
