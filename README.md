@@ -3,26 +3,35 @@
   <img src="assets/banner-light.svg" width="100%" alt="Jey Kim. Human-Centered NLP, Human-AI Interaction, LLM Evaluation. Whose standards do our evaluations encode?">
 </picture>
 
-I'm an undergraduate in Applied AI at Sungkyunkwan University.
-I study how AI systems that appear neutral affect different users differently.
+<p align="center">
+  I'm an undergraduate in Applied AI at Sungkyunkwan University.<br>
+  I study how AI systems that appear neutral affect different users differently.
+</p>
 
-## Questions I keep asking
+<p align="center">
+  <a href="mailto:jeynkimn@gmail.com"><img src="https://img.shields.io/badge/Email-7B9BD6?style=flat-square&logo=gmail&logoColor=white" alt="Email"></a>
+  <a href="https://www.linkedin.com/in/jey-kim"><img src="https://img.shields.io/badge/LinkedIn-7B9BD6?style=flat-square&logo=linkedin&logoColor=white" alt="LinkedIn"></a>
+  <img src="https://img.shields.io/badge/Seoul-59636E?style=flat-square" alt="Seoul">
+</p>
 
-- **Whose judgment is the standard?** LLM judges and the cultural errors they miss
-- **Who is the simulated user?** What user simulators should reproduce, including their blind spots
-- **Do people notice when a model just agrees?** LLM sycophancy, type by type
+### Questions I keep asking
 
-## Work you can open
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="assets/questions-dark.svg">
+  <img src="assets/questions-light.svg" width="100%" alt="1. Whose judgment is the standard? LLM judges and cultural errors. 2. Who is the simulated user? What user simulators should reproduce. 3. Do people notice when a model just agrees? LLM sycophancy, type by type.">
+</picture>
 
-- **[Structural risk pathways to youth withdrawal](https://github.com/twelevenee/youth-isolation-risk-pathways)**<br>
-  Does structural disadvantage push young people into isolation risk and into severe withdrawal in the same way? Survey-weighted analysis of national microdata (N = 15,098), with the poster and a list of what was corrected after presentation.
-- **[Who Gets Heard?](https://github.com/twelevenee/birdsong-long-tail)**<br>
-  Are under-recorded bird species left behind by audio models? A pre-registered study, including the hypothesis that failed.
-- **[Gender bias in Korean word embeddings](https://github.com/twelevenee/korean-embedding-bias)** · [across corpora](https://github.com/twelevenee/korean-embedding-bias-multidomain)<br>
-  What does debiasing fix, what does it break, and does the bias depend on what the model reads?
-- **[Name It](https://github.com/twelevenee/nameitt)** (discontinued prototype)<br>
-  A tool for naming experiences of gender-based harm, with an honest account of what it gets wrong.
+### Work you can open
 
-I also write poetry.
+<p>
+<a href="https://github.com/twelevenee/youth-isolation-risk-pathways"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/card-youth-dark.svg"><img src="assets/card-youth-light.svg" width="49%" alt="Youth withdrawal pathways"></picture></a>
+<a href="https://github.com/twelevenee/birdsong-long-tail"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/card-birdsong-dark.svg"><img src="assets/card-birdsong-light.svg" width="49%" alt="Who Gets Heard?"></picture></a>
+</p>
+<p>
+<a href="https://github.com/twelevenee/korean-embedding-bias"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/card-embedding-dark.svg"><img src="assets/card-embedding-light.svg" width="49%" alt="Gender bias in Korean word embeddings"></picture></a>
+<a href="https://github.com/twelevenee/nameitt"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/card-nameitt-dark.svg"><img src="assets/card-nameitt-light.svg" width="49%" alt="Name It, a discontinued prototype"></picture></a>
+</p>
 
-[Email](mailto:jeynkimn@gmail.com) · [LinkedIn](https://www.linkedin.com/in/jey-kim) · Seoul
+<sub>The embedding study continues across corpora in <a href="https://github.com/twelevenee/korean-embedding-bias-multidomain">korean-embedding-bias-multidomain</a>.</sub>
+
+<p align="center"><sub>I also write poetry.</sub></p>
