@@ -1,6 +1,6 @@
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="assets/banner-dark.svg">
-  <img src="assets/banner-light.svg" width="100%" alt="Jey Kim, Applied AI at Sungkyunkwan University. Human-Centered NLP, Human-AI Interaction, LLM Evaluation. Who does AI fail, and who gets counted when we measure it?">
+  <img src="assets/banner-light.svg" width="100%" alt="Jey Kim, Applied AI at Sungkyunkwan University. Human-AI Interaction, Human-Centered NLP, LLM Evaluation. Who does AI fail, and who gets counted when we measure it?">
 </picture>
 
 <picture>
