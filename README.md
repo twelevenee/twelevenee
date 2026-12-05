@@ -1,9 +1,7 @@
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="assets/banner-dark.svg">
-  <img src="assets/banner-light.svg" width="100%" alt="Jey Kim. Human-Centered NLP, Human-AI Interaction, LLM Evaluation. The people AI fails most are the ones our evaluations count least.">
+  <img src="assets/banner-light.svg" width="100%" alt="Jey Kim, Applied AI at Sungkyunkwan University. Human-Centered NLP, Human-AI Interaction, LLM Evaluation. The people AI fails most are the ones our evaluations count least.">
 </picture>
-
-<p align="center">Undergraduate in Applied AI at Sungkyunkwan University</p>
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="assets/mission-dark.svg">
