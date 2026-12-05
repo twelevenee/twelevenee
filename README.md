@@ -33,5 +33,3 @@
 <a href="https://github.com/twelevenee/korean-embedding-bias"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/card-embedding-dark.svg"><img src="assets/card-embedding-light.svg" width="49%" alt="Gender bias in Korean word embeddings"></picture></a>
 <a href="https://github.com/twelevenee/nameitt"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/card-nameitt-dark.svg"><img src="assets/card-nameitt-light.svg" width="49%" alt="Name It, a discontinued prototype"></picture></a>
 </p>
-
-<p align="center"><sub>I also write poetry.</sub></p>
