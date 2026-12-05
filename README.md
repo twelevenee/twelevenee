@@ -1,19 +1,19 @@
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="assets/banner-dark.svg">
-  <img src="assets/banner-light.svg" width="100%" alt="Jey Kim. Human-Centered NLP, Human-AI Interaction, LLM Evaluation. Whose standards do our evaluations encode?">
+  <img src="assets/banner-light.svg" width="100%" alt="Jey Kim. Human-Centered NLP, Human-AI Interaction, LLM Evaluation. The people AI fails most are the ones our evaluations count least.">
 </picture>
 
 <p align="center">Undergraduate in Applied AI at Sungkyunkwan University</p>
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="assets/mission-dark.svg">
-  <img src="assets/mission-light.svg" width="100%" alt="What I do: How AI systems that appear neutral affect different users differently, especially vulnerable ones, and whose standards our evaluations encode. Why I do it: Because systems built for the average user fail people, and those failures should be measured. People most affected by AI are often the least represented in how it is evaluated.">
+  <img src="assets/mission-light.svg" width="100%" alt="What I do: I study how AI systems that look neutral affect different people differently, especially those at the margins, and whose standards our evaluations encode. Why I do it: Systems built for the average user fail real people. I want those failures measured, starting with the people our evaluations leave out.">
 </picture>
 
 <p align="center">
-  <a href="mailto:jeynkimn@gmail.com"><img src="https://img.shields.io/badge/Email-7B9BD6?style=flat-square&logo=gmail&logoColor=white" alt="Email"></a>
-  <a href="https://www.linkedin.com/in/jey-kim"><img src="https://img.shields.io/badge/LinkedIn-7B9BD6?style=flat-square&logo=linkedin&logoColor=white" alt="LinkedIn"></a>
-  <img src="https://img.shields.io/badge/Seoul-59636E?style=flat-square" alt="Seoul">
+  <a href="mailto:jeynkimn@gmail.com"><img src="https://img.shields.io/badge/Email-0F1B2D?style=flat-square&logo=gmail&logoColor=white" alt="Email"></a>
+  <a href="https://www.linkedin.com/in/jey-kim"><img src="https://img.shields.io/badge/LinkedIn-0F1B2D?style=flat-square&logo=linkedin&logoColor=white" alt="LinkedIn"></a>
+  <img src="https://img.shields.io/badge/Seoul-E8613C?style=flat-square" alt="Seoul">
 </p>
 
 ### Questions I keep asking
