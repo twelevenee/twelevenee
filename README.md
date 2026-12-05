@@ -3,10 +3,12 @@
   <img src="assets/banner-light.svg" width="100%" alt="Jey Kim. Human-Centered NLP, Human-AI Interaction, LLM Evaluation. Whose standards do our evaluations encode?">
 </picture>
 
-<p align="center">
-  I'm an undergraduate in Applied AI at Sungkyunkwan University.<br>
-  I study how AI systems that appear neutral affect different users differently.
-</p>
+<p align="center">Undergraduate in Applied AI at Sungkyunkwan University</p>
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="assets/mission-dark.svg">
+  <img src="assets/mission-light.svg" width="100%" alt="What I do: How AI systems that appear neutral affect different users differently, especially vulnerable ones, and whose standards our evaluations encode. Why I do it: Because systems built for the average user fail people, and those failures should be measured. People most affected by AI are often the least represented in how it is evaluated.">
+</picture>
 
 <p align="center">
   <a href="mailto:jeynkimn@gmail.com"><img src="https://img.shields.io/badge/Email-7B9BD6?style=flat-square&logo=gmail&logoColor=white" alt="Email"></a>
