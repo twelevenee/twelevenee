@@ -18,7 +18,7 @@
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="assets/questions-dark.svg">
-  <img src="assets/questions-light.svg" width="100%" alt="1. Whose judgment is the standard? LLM judges and cultural errors. 2. Who is the simulated user? What user simulators should reproduce. 3. Do people notice when a model just agrees? LLM sycophancy, type by type.">
+  <img src="assets/questions-light.svg" width="100%" alt="1. Who does a neutral system fail? Uneven harms, sycophancy, the margins. 2. Where does the bias come from? Data, representations, the long tail. 3. Whose standard does the evaluation encode? LLM judges, gold labels, simulated users.">
 </picture>
 
 ### Work you can open
